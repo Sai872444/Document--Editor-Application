@@ -1,0 +1,47 @@
+{
+  "id": "d0c01604-441f-498c-9d22-00c59c8dc8ac",
+  "title": "Computing Tutorials",
+  "elements": [
+    {
+      "type": "PARAGRAPH",
+      "id": "c3c9ca17-7be5-4082-98d3-ffb38b07fe10",
+      "properties": {
+        "text": "In the field of Computing Science we will learn on how to create machine learning models llms ,this involves learning on how to use datasets,and also the environments that helps us achieve the objectives such as using Kaggle and others.Thanks."
+      }
+    },
+    {
+      "type": "HEADLINE",
+      "id": "98508ce1-d03f-40fb-9a5c-819303ea5be6",
+      "properties": {
+        "text": "Integrating Openai API keys into our model to make our models robust",
+        "level": 2
+      }
+    },
+    {
+      "type": "HEADLINE",
+      "id": "24309200-80bd-40a1-bc3a-b0ea823fd243",
+      "properties": {
+        "text": "Using LLMs",
+        "level": 3
+      }
+    },
+    {
+      "type": "HEADLINE",
+      "id": "c7c86964-d9ca-434a-9693-5e49dc996e01",
+      "properties": {
+        "text": "You should have installed VS code in your pc please",
+        "level": 4
+      }
+    },
+    {
+      "type": "IMAGE",
+      "id": "5ca7bbed-2310-4e24-9fc2-1079fc5f3dee",
+      "properties": {
+        "altText": "",
+        "height": 400,
+        "filename": "png",
+        "width": 200
+      }
+    }
+  ]
+}

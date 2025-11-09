@@ -1,0 +1,21 @@
+{
+  "id": "1d645a05-d4be-4587-a422-c1c815cd0741",
+  "title": "Programming",
+  "elements": [
+    {
+      "type": "PARAGRAPH",
+      "id": "4ff36c5c-e272-4bff-9a2f-e6736ff89404",
+      "properties": {
+        "text": "Computing Science introduction to advanced database organization"
+      }
+    },
+    {
+      "type": "HEADLINE",
+      "id": "a4f6441b-73c9-4d79-aa3a-1c9bb266b072",
+      "properties": {
+        "level": 2,
+        "text": "Using C++"
+      }
+    }
+  ]
+}
