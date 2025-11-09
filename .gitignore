@@ -9,3 +9,6 @@ bin/
 .classpath
 *.log
 logs/
+# Ignore credentials and tokens
+src/main/resources/credentials.json
+tokens/
